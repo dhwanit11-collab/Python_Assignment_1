@@ -1,0 +1,6 @@
+print("Python uses:-")
+print("Desktop apps:-Text editors")
+print("AI:-Chatbots and AI Assitants")
+print("Data Science:-Predicting future ideas")
+print("Automation:-Renaming hundred of files")
+print("Web applications:-E-commerce websites")

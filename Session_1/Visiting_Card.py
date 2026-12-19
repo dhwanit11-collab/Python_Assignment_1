@@ -1,0 +1,1 @@
+print("Tops Technologies\n","Dhwanit Shah\n","Rahul Sir\n","900000000\n","Ahmedabad")

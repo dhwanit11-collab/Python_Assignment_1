@@ -1,0 +1,19 @@
+fee=1500
+rate=5.99
+name="Hightech"
+flag=True
+a=["benchpress","shoulder press","push-ups"]
+d={"name":"Dhwanit","age":"27"}
+print(type(a))
+print(type(d))
+print(type(fee))
+print(type(rate))
+print(type(name))
+print(type(flag))
+fee_copy=fee
+print(fee)
+print(fee_copy)
+fee=200
+fee_copy=fee
+print(fee)
+print(fee_copy)
